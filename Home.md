@@ -1,3 +1,5 @@
+_JCF, Mar-25-2022: the contents below this message haven't been edited in over a year and are now largely obsolete. For instructions on how to install the Spack stack of DUNE DAQ packages, go [here](https://github.com/DUNE-DAQ/proto-spack/wiki/Build-dunedaq-v2.9.0-in-spack-with-docker)_
+
 #  **DUNE DAQ Spack: First results**
 
 These tests are based on the [DUNE-DAQ](https://dune-daq.github.io/dunedaq-spack) document. 
